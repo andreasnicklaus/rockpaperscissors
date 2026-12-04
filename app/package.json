@@ -28,7 +28,7 @@
     "vue-router": "3.6.5"
   },
   "devDependencies": {
-    "@babel/core": "7.29.13",
+    "@babel/core": "7.29.16",
     "eslint": "8.57.1",
     "sass": "1.108.2",
     "vue-template-compiler": "2.7.16"
