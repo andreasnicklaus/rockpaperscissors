@@ -30,7 +30,7 @@
   "devDependencies": {
     "@babel/core": "7.29.21",
     "eslint": "8.57.1",
-    "sass": "1.109.0",
+    "sass": "2.2.0",
     "vue-template-compiler": "2.7.16"
   },
   "eslintConfig": {
